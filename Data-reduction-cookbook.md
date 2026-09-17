@@ -397,6 +397,7 @@ these.
 | `qa_blend.m`, `blend1.m` … `blend4.m` | the target's 1.8″ companion: Gaia sources within 4″, blob separation against Gaia, relative motion of the pair from raw positions, seeing dependence of both centroids, the single-detection epochs, the control on other close pairs, the seeing-trend PM refit |
 | `v13cmpstars.m` | decade RMS of the comparison stars in a solution |
 | `popcensus.m` | stellar-population census of the clean calibrators with Gaia DR3: parallax, motion and colour of foreground (parallax > 0.3 mas at 3σ) against bulge stars, and whether the foreground behaves differently in the residual statistics (it does not; report section 8, candidate 12) |
+| `plxtest.m` | the parallax test: one iteration with a per-star parallax on the saved v13 solution, compared with Gaia parallaxes (report section 8, candidate 13); needs `runIterDetrendMSc`'s `Plx` argument and `IterFit/expandParSPlx` |
 
 ---
 
