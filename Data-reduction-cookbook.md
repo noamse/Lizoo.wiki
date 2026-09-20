@@ -322,6 +322,7 @@ Run in this order after steps 8–11 (each reads `Results/v13/` and writes into
 | `v13figs.m` | `report_v13_motion_<field>_<tag>.png` (14) | 2 × 2 motion figures per star: X and Y, PM retained and removed |
 | `v13e_ba.m` | `report_v13_target_beforeafter.png` | the target in both fields before and after PM detrending |
 | `v13csv.m` | `source_motion_v13_<field>[_<tag>].csv` (14) | per-epoch positions of the target and each comparison star |
+| `epochcsv.m` (`RUN=v13` or `v6`) | `source_epochs_<RUN>_<field>.csv` | the target in every frame it was measured in, with the `used` flag and per-frame quality columns (S/N, magnitude, PSF χ², FWHM, airmass, parallactic angle, frame residual rms, photon-limited error, the SysRem correction applied) |
 | `mkreport_v13.py` | `~/matlab/Lizoo/runKMT/report/report_v13.html` | Markdown (`doc/report_v13.md`) + figures → HTML |
 
 then
