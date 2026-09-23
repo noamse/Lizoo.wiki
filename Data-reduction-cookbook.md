@@ -399,6 +399,8 @@ these.
 | `v13cmpstars.m` | decade RMS of the comparison stars in a solution |
 | `popcensus.m` | stellar-population census of the clean calibrators with Gaia DR3: parallax, motion and colour of foreground (parallax > 0.3 mas at 3σ) against bulge stars, and whether the foreground behaves differently in the residual statistics (it does not; report section 8, candidate 12) |
 | `plxtest.m` | the parallax test: one iteration with a per-star parallax on the saved v13 solution, compared with Gaia parallaxes (report section 8, candidate 13); needs `runIterDetrendMSc`'s `Plx` argument and `IterFit/expandParSPlx` |
+| `skyback.m` | sky surface brightness of the field: per-epoch zero point from the 14 < I < 17 stars, `BACK_IM` in counts per pixel scaled to counts per arcsec² (×6.25), median 18.39 mag/arcsec² in both fields, 18.8 in the darkest decile; in this crowding the background includes the unresolved stellar component, so it is an upper bound on the true sky |
+| `skycheck.m` | the checks behind it: zero-point drift over the decade (28.13 → 27.85), `VAR_IM`/`BACK_IM` ≈ 1, and the dependence of the sky on Moon illumination, Moon distance and airmass |
 
 ---
 
